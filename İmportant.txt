@@ -1,0 +1,17 @@
+1. Aim of Project?
+  Website design for university.
+
+2. UML of the project?
+  Available in file
+
+3. Which program did you use and why?
+   Visual studio code and Lucidchart because it is easy and practical to use
+
+4. Video of your project?
+   Available in file
+
+5. Does your project have a problem or work well?
+   It works fine on my own monitor, but problems may occur when switching to a smaller screen.
+
+
+Talha Topal 200218024

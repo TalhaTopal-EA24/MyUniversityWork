@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navigation">
+          <a href="index.html">Home</a>
+        </nav>
+      </header>
+	
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d133410.07696385833!2d-71.12313576306086!3d42.36439196970979!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89e379f063e53817%3A0x2b346e00e0a3bec8!2sBoston%20%C3%9Cniversitesi!5e0!3m2!1str!2str!4v1703840605559!5m2!1str!2str"
+       width="600" 
+       height="350" 
+       style="border:0;" 
+       allowfullscreen="" 
+       loading="lazy" 
+       referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    
+    <div class="container">
+		<h2>Get in Touch</h2>
+		<form onsubmit="emailSend(); reset(); return false;">
+			<input type="text" id="name" placeholder="Your name.." name="firstname" required>
+			<input type="text" id="phone" placeholder="Your phone.." name="phone" required>
+			<input type="email" id="email" placeholder="Your email.." name="email" required>
+			<button type="submit" class="btn">submit</button>
+		</form>
+	</div> 
+	
+<script>
+    function emailSend() {
+
+    const name= document.getElementById("name");
+    const phone = document.getElementById("phone");
+    const email = document.getElementById("email");
+
+	let ebody = `
+        <b> Name: </b> ${name.value}
+        <br/>
+        <b> Phone: </b> ${phone.value}
+        <br/>
+        <b> Email: </b> ${email.value}
+        <br/>
+        We will contact with you as soon as possible.
+        `;
+Email.send({
+	SecureToken : "56f26d85-b126-446d-a9e8-95323b77897f",
+	To : "talhatopal471@gmail.com",
+	From : "talhatopal471@gmail.com",
+	Subject : "Unıversity",
+	Body : ebody
+}).then(
+message => alert(message)
+);
+}
+
+  </script>
+        <script src="https://smtpjs.com/v3/smtp.js"></script>
+</body>
+</html>
+

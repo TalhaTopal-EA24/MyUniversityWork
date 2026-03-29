@@ -1,0 +1,88 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  body{
+  background-image: url('images/uni.jpg');
+  background-size: cover; 
+  background-repeat: no-repeat; 
+  background-attachment: fixed; 
+  background-position: center;
+   
+  }
+
+  header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 100px;
+    display: flex;
+    justify-content: flex-end; 
+    align-items: center;
+    z-index: 99;
+  }
+
+  .navigation a{
+    position: relative;
+    font-size: 1.2em;
+    font-weight: 700;
+    color: #164939;
+    text-decoration: none;
+    margin-left: 40px;
+  }
+  
+  .navigation a::after  {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 3px;
+    background: #fff;
+    border-radius: 5px;
+    transform: scaleX(0);
+    transition: transform .5s;
+  }
+  .navigation a:hover::after{
+    transform: scaleX(1);
+  }
+
+  h1 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 24px;
+    color: rgb(207, 230, 0);
+    padding-top: 80px;
+    text-align: center; 
+    word-spacing: 20px;
+  }
+  .paragraph1 {
+    padding-left: 40px;
+    padding-top: 60px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 16px;
+    color: rgb(46, 48, 49);
+    margin-bottom: 10px;
+  }
+  
+  table {
+    border-collapse: collapse; 
+    width: 60%; 
+    margin-left: 360px;
+    margin-top: 20%;
+    color: #fff;
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, .5);
+    border-radius: 10px;
+    backdrop-filter: blur(20px);
+  }
+
+  th, td {
+    border: 2px solid #ddd; 
+    padding: 19px; 
+    text-align: left; 
+  }
